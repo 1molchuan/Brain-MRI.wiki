@@ -124,32 +124,12 @@
 ---
 
 ## 📸 效果展示
-
-### 性能分析图表
-
-> **提示**：请在此处上传性能分析柱状图（Performance Bar Chart）的截图
-> 
-> 示例：显示 Dice、IoU、Precision、Recall 四个指标的均值和标准差
-
-![性能分析图表](placeholder_performance_chart.png)
-
 ### 脑部 MRI 分割结果对比
+<img width="1392" height="850" alt="image" src="https://github.com/user-attachments/assets/70cf6868-e2a7-4065-a6c9-8bab309a51f8" />
+（训练结果）
 
-> **提示**：请在此处上传 Brain Overlay 对比图的截图
-> 
-> 示例：显示原图、Ground Truth、预测结果、叠加对比
 
 ![分割结果对比](placeholder_overlay.png)
-
-### 训练历史曲线
-
-> **提示**：请在此处上传训练历史曲线的截图
-> 
-> 示例：显示 Loss 和 Dice 随训练轮次的变化趋势
-
-![训练历史曲线](placeholder_training_history.png)
-
----
 
 ## 🚀 快速开始
 
