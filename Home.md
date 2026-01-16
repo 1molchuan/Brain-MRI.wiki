@@ -127,9 +127,9 @@
 ### 脑部 MRI 分割结果对比
 <img width="1392" height="850" alt="image" src="https://github.com/user-attachments/assets/70cf6868-e2a7-4065-a6c9-8bab309a51f8" />
 （训练结果）
+![分割结果对比]
+<img width="1458" height="512" alt="image" src="https://github.com/user-attachments/assets/cbd6ca64-e85a-4bde-aa12-6efc269ce840" />
 
-
-![分割结果对比](placeholder_overlay.png)
 
 ## 🚀 快速开始
 
