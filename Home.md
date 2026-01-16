@@ -1,4 +1,4 @@
-![alt](url)Welcome to the Brain-MRI wiki!
+
 # 项目架构与使用指南
 
 ## 目录
